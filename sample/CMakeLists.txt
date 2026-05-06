@@ -12,6 +12,8 @@ set(PRODUCER_BENCHMARK_SOURCE_FILES log_producer_benchmark.c)
 
 set(PRODUCER_FRAME_SOURCE_FILES video_frame_producer_sample.c)
 
+set(PRODUCER_STABILITY_DEMO_SOURCE_FILES producer_stability_demo/producer_stability_demo.cpp)
+
 include_directories (${CURL_INCLUDE_DIR})
 include_directories ("${CMAKE_SOURCE_DIR}/src")
 
@@ -41,3 +43,9 @@ _TARGET_SAMPLE_LIBRARIES(log_producer_sample "${PRODUCER_SAMPLE_SOURCE_FILES}")
 _TARGET_SAMPLE_LIBRARIES(log_post_logs_sample "${POST_LOGS_SOURCE_FILES}")
 
 _TARGET_SAMPLE_LIBRARIES(log_producer_benchmark "${PRODUCER_BENCHMARK_SOURCE_FILES}")
+
+_TARGET_SAMPLE_LIBRARIES(log_producer_stability_demo "${PRODUCER_STABILITY_DEMO_SOURCE_FILES}")
+set_target_properties(log_producer_stability_demo PROPERTIES
+        CXX_STANDARD 11
+        CXX_STANDARD_REQUIRED YES
+        CXX_EXTENSIONS NO)

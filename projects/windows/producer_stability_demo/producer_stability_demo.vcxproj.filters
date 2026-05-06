@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Demo">
+      <UniqueIdentifier>{A8F7CC1B-19C7-4A86-BD8B-DF3364C7EB43}</UniqueIdentifier>
+      <Extensions>cpp</Extensions>
+    </Filter>
+    <Filter Include="SDK Sources">
+      <UniqueIdentifier>{F1E958A4-976B-47E6-9CF5-5688431F66F8}</UniqueIdentifier>
+      <Extensions>c</Extensions>
+    </Filter>
+    <Filter Include="SDK Headers">
+      <UniqueIdentifier>{5E823A3A-9A68-4AA5-AC79-E207CC3398FC}</UniqueIdentifier>
+      <Extensions>h</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\..\sample\producer_stability_demo\producer_stability_demo.cpp">
+      <Filter>Demo</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\hmac-sha.c">
+      <Filter>SDK Sources</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\inner_log.c">
+      <Filter>SDK Sources</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\log_api.c">
+      <Filter>SDK Sources</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\log_builder.c">
+      <Filter>SDK Sources</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\log_producer_client.c">
+      <Filter>SDK Sources</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\log_producer_common.c">
+      <Filter>SDK Sources</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\log_producer_config.c">
+      <Filter>SDK Sources</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\log_producer_manager.c">
+      <Filter>SDK Sources</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\log_producer_sender.c">
+      <Filter>SDK Sources</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\log_queue.c">
+      <Filter>SDK Sources</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\log_util.c">
+      <Filter>SDK Sources</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\lz4.c">
+      <Filter>SDK Sources</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\md5.c">
+      <Filter>SDK Sources</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\sds.c">
+      <Filter>SDK Sources</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\sha1.c">
+      <Filter>SDK Sources</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\..\src\hmac-sha.h">
+      <Filter>SDK Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\src\inner_log.h">
+      <Filter>SDK Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\src\log_api.h">
+      <Filter>SDK Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\src\log_builder.h">
+      <Filter>SDK Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\src\log_define.h">
+      <Filter>SDK Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\src\log_inner_include.h">
+      <Filter>SDK Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\src\log_multi_thread.h">
+      <Filter>SDK Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\src\log_producer_client.h">
+      <Filter>SDK Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\src\log_producer_common.h">
+      <Filter>SDK Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\src\log_producer_config.h">
+      <Filter>SDK Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\src\log_producer_manager.h">
+      <Filter>SDK Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\src\log_producer_sender.h">
+      <Filter>SDK Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\src\log_queue.h">
+      <Filter>SDK Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\src\log_util.h">
+      <Filter>SDK Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\src\lz4.h">
+      <Filter>SDK Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\src\md5.h">
+      <Filter>SDK Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\src\sds.h">
+      <Filter>SDK Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\src\sha1.h">
+      <Filter>SDK Headers</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
